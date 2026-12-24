@@ -57,7 +57,7 @@
 
       <text x="62" y="156" fill="url(#titleGrad)" font-size="86" font-weight="800" letter-spacing="0.5" font-family="'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace">WhiteEnzuo</text>
 
-      <text x="66" y="196" fill="#e3ede6" fill-opacity="0.95" font-size="23" font-family="-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" letter-spacing="1.5">AI 后端工程师 · 北京 · 广油学子</text>
+      <text x="66" y="196" fill="#e3ede6" fill-opacity="0.95" font-size="23" font-family="-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" letter-spacing="1.5">AI 后端工程师 · 北京</text>
 
       <!-- chips -->
       <g font-family="-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15.5">
