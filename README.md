@@ -66,7 +66,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=WhiteEnzuo&bg_color=0e1410&color=7ee787&line=7ee787&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WhiteEnzuo&theme=github_dark" alt="Profile summary" />
 </div>
 
 ## 🐍 贡献小蛇
