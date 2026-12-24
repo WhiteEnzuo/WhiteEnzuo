@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-label="WhiteEnzuo — AI 后端工程师">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#060c09"/>
+      <stop offset="0.55" stop-color="#0e1a14"/>
+      <stop offset="1" stop-color="#09120e"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 30) rotate(32) scale(420 230)">
+      <stop stop-color="#7ee787" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#7ee787" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 280) rotate(-30) scale(380 210)">
+      <stop stop-color="#34d399" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#7ee787" fill-opacity="0.1"/>
+    </pattern>
+    <linearGradient id="titleGrad" x1="64" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f0f3ef"/>
+      <stop offset="0.55" stop-color="#c9f7d6"/>
+      <stop offset="1" stop-color="#7ee787"/>
+      <animate attributeName="x1" values="64;300;64" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="360;620;360" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="160" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7ee787" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7ee787" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#7ee787" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="round">
+      <rect x="1" y="1" width="1198" height="298" rx="22"/>
+    </clipPath>
+    <clipPath id="typeClip">
+      <rect x="670" y="192" width="0" height="28">
+        <animate attributeName="width" values="0;0;346;346;0" keyTimes="0;0.12;0.62;0.94;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#dots)"/>
+    <ellipse cx="230" cy="60" rx="360" ry="190" fill="url(#glow1)"/>
+    <ellipse cx="1010" cy="270" rx="330" ry="180" fill="url(#glow2)"/>
+    <rect x="1" y="1" width="1198" height="298" rx="22" stroke="#7ee787" stroke-opacity="0.22" stroke-width="1.5"/>
+
+    <!-- left: identity -->
+    <g>
+      <circle cx="71" cy="66" r="5" fill="#7ee787">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="86" y="71" fill="#7ee787" font-size="14" letter-spacing="3.2" font-family="'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace" font-weight="600">AI BACKEND ENGINEER · BEIJING</text>
+
+      <text x="62" y="156" fill="url(#titleGrad)" font-size="86" font-weight="800" letter-spacing="0.5" font-family="'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace">WhiteEnzuo</text>
+
+      <text x="66" y="196" fill="#e3ede6" fill-opacity="0.95" font-size="23" font-family="-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" letter-spacing="1.5">AI 后端工程师 · 北京 · 广油学子</text>
+
+      <!-- chips -->
+      <g font-family="-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15.5">
+        <rect x="64" y="222" width="104" height="34" rx="17" fill="#7ee787" fill-opacity="0.09" stroke="#7ee787" stroke-opacity="0.45"/>
+        <text x="116" y="244" text-anchor="middle" fill="#b8f5c9">生产级 AI</text>
+
+        <rect x="178" y="222" width="150" height="34" rx="17" fill="#7ee787" fill-opacity="0.09" stroke="#7ee787" stroke-opacity="0.45"/>
+        <text x="253" y="244" text-anchor="middle" fill="#b8f5c9">Agent 安全边界</text>
+
+        <rect x="338" y="222" width="96" height="34" rx="17" fill="#7ee787" fill-opacity="0.09" stroke="#7ee787" stroke-opacity="0.45"/>
+        <text x="386" y="244" text-anchor="middle" fill="#b8f5c9">多云架构</text>
+
+        <rect x="444" y="222" width="96" height="34" rx="17" fill="#7ee787" fill-opacity="0.09" stroke="#7ee787" stroke-opacity="0.45"/>
+        <text x="492" y="244" text-anchor="middle" fill="#b8f5c9">性能优化</text>
+      </g>
+    </g>
+
+    <!-- right: terminal -->
+    <g font-family="'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace">
+      <rect x="648" y="50" width="492" height="200" rx="18" fill="#08110c" fill-opacity="0.92" stroke="#7ee787" stroke-opacity="0.28" stroke-width="1.5"/>
+      <circle cx="676" cy="74" r="5.5" fill="#ff5f57"/>
+      <circle cx="696" cy="74" r="5.5" fill="#febc2e"/>
+      <circle cx="716" cy="74" r="5.5" fill="#28c840"/>
+      <text x="748" y="79" fill="#6f8a7b" font-size="12.5">enzuo@whiteenzuo: ~/focus</text>
+      <line x1="648" y1="94" x2="1140" y2="94" stroke="#7ee787" stroke-opacity="0.14"/>
+
+      <text x="672" y="126" font-size="15" fill="#e6efe9"><tspan fill="#7ee787">$</tspan> whoami</text>
+      <text x="672" y="152" font-size="15" fill="#b8f5c9" font-weight="700">WhiteEnzuo</text>
+
+      <text x="672" y="186" font-size="15" fill="#e6efe9"><tspan fill="#7ee787">$</tspan> cat focus.txt</text>
+      <g clip-path="url(#typeClip)">
+        <text x="672" y="213" font-size="15" fill="#e6efe9" font-family="-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-weight="500">生产级 AI · Agent 安全边界 · 多云架构 · 性能优化</text>
+      </g>
+      <rect x="1021" y="198" width="9" height="18" fill="#7ee787">
+        <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="672" y="238" font-size="14.5" fill="#e6efe9"><tspan fill="#7ee787">$</tspan> open <tspan fill="#7ee787" text-decoration="underline">https://whiteenzuo.cn</tspan></text>
+    </g>
+
+    <!-- animated sweep line -->
+    <rect y="296" width="180" height="3" fill="url(#sweep)">
+      <animate attributeName="x" values="-180;1200" dur="4.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
